@@ -1,0 +1,28 @@
+# Basic Structure
+The code is organized into three sections:
+
+
+## Reference Programs (eg def ...)
+In the main directory are four files that contain the short programs used in running the code.
+
+### file_funcs.py
+Contains all the early stage code for reading and modifying individual files.
+
+* Reading Files
+* Writing Files
+* Rebinning
+* Truncating
+* Many Types of Flagging
+* Converting the timestamp to sidereal time.
+
+### eff_funcs.py
+Contains all the code for calculating the transmission efficiency.
+This is calculated using secondary files measured with the Vector Network Analyzer
+
+
+### cal_funcs.py
+Contains the code for the calibration process including generating the appropriate arrays (both data and model) and doing least squares fitting.
+
+Also contains the code used to do simple foreground fitting.
+
+##
