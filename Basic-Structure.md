@@ -1,4 +1,4 @@
-The code is organized into two sections:
+The code in the repository is broken up into two parts:
 
 ## Reference Programs (eg def ...)
 In the main directory are four files that contain the short programs used in running the code.
@@ -33,5 +33,10 @@ Contains the code for creating temperature model data given the GSM model data a
 In the run_scripts and run_scripts_Karoo directories are the actual scripts that are run in python. 
 
 
-## Old Code
+#Miscellaneous Other files
+
+## Old Code directory
 This is the original code I wrote, and can be mostly ignored.
+
+##Calibration Process 
+I had started writing a .tex file about the code, but didn't finish, so you can ignore that.
