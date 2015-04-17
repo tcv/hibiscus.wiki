@@ -1,6 +1,4 @@
-# Basic Structure
-The code is organized into three sections:
-
+The code is organized into two sections:
 
 ## Reference Programs (eg def ...)
 In the main directory are four files that contain the short programs used in running the code.
@@ -25,4 +23,15 @@ Contains the code for the calibration process including generating the appropria
 
 Also contains the code used to do simple foreground fitting.
 
-##
+### gsm_funcs.py
+
+_Still a work in progress_
+
+Contains the code for creating temperature model data given the GSM model data and the simulated beam data. 
+
+## Running Scripts
+In the run_scripts and run_scripts_Karoo directories are the actual scripts that are run in python. 
+
+
+## Old Code
+This is the original code I wrote, and can be mostly ignored.
