@@ -13,9 +13,11 @@ To prepare the calibration data for use, you then run:
 *noise_prep
 *term_prep 
 
-After that the data should be ready for calibration. There are two versions, gsm_cal.py and dgsm_cal.py. Use dgsm_cal.py, as the other one was from an old version of the code. 
+After that the data should be ready for calibration. There are two versions, gsm_cal.py and dgsm_cal.py. Use dgsm_cal.py, as the other one was from an old version of the code which didn't remove the daily mean before least squares fitting. 
 
-Next is foreground_subtract, which removes a polynomial from the calibrated data.
+Calibration is run separately for each day of data since the code relies on 1 sidereal day of time to do the fitting. 
 
-Finally, 
+Next is foreground_subtract.py, which removes a polynomial from the calibrated data. Previously this was used independently for each day of calibrated data.
+
+Finally, there are a number of other codes to combine the foreground_subtract.py results from multiple days and make the various data plots needed for results discussions. 
 
